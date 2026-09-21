@@ -5,9 +5,9 @@ import { PHONE_CALL_URL, PHONE_DISPLAY, PHONE_TEXT_URL } from "@/lib/site";
 import { motion } from "framer-motion";
 
 const trustItems = [
-  "Free working preview before you pay",
-  "Built around calls, texts, and Google",
-  "Clear pricing with no pressure",
+  "Free working website preview before you pay",
+  "Websites, apps, SEO, ads, and social",
+  "Built around real small-business goals",
 ];
 
 export default function Hero() {
@@ -32,11 +32,10 @@ export default function Hero() {
             </h1>
 
             <p className="mt-7 max-w-2xl text-lg leading-8 text-[var(--text-soft)]">
-              Most local businesses already do good work. The website just needs
-              to make that obvious before someone moves on to the next result. I
-              build clean, modern websites for Arkansas businesses that need more
-              trust, clearer info, and easier ways for customers to call, text,
-              or request a quote.
+              I build clean websites for Arkansas businesses that need more trust,
+              clearer information, and better ways for customers to reach out.
+              When the job needs more than a normal website, I also build custom
+              web apps and help with local SEO, Google Ads, and social media.
             </p>
 
             <div className="mt-9 flex flex-wrap items-center gap-4">
@@ -44,8 +43,8 @@ export default function Hero() {
                 Get your free preview now
               </Link>
 
-              <Link href="/portfolio" className="btn btn-secondary">
-                See recent work
+              <Link href="/services" className="btn btn-secondary">
+                See everything I build
               </Link>
             </div>
 
@@ -109,8 +108,8 @@ export default function Hero() {
                     </h2>
 
                     <p className="mt-3 text-sm leading-6 text-white/75">
-                      A real working preview gives you something to judge before
-                      you spend money on a full build.
+                      For websites, I can build a real working preview so you
+                      have something concrete to judge before committing.
                     </p>
                   </div>
                 </div>
@@ -127,16 +126,16 @@ export default function Hero() {
         >
           {[
             {
-              title: "For local service businesses",
-              text: "Contractors, cleaners, lawn care, restaurants, shops, rentals, and local companies that need customers to understand what they do fast.",
+              title: "Websites that help people act",
+              text: "Contractors, cleaners, restaurants, rentals, shops, and service businesses built around calls, quote requests, bookings, and trust.",
             },
             {
-              title: "Built for Google and mobile",
-              text: "Clean structure, fast pages, strong service sections, and layouts that make sense on the phone people are actually using.",
+              title: "Apps and business systems",
+              text: "Web apps, SaaS products, dashboards, booking flows, portals, and internal tools when the business needs real functionality.",
             },
             {
-              title: "Designed to create action",
-              text: "The goal is not just a prettier site. The goal is more calls, quote requests, messages, and trust before the customer reaches out.",
+              title: "Marketing that connects to the site",
+              text: "Local SEO, Google Ads, social content, and paid social work best when the website and campaign are built to support each other.",
             },
           ].map((item) => (
             <div

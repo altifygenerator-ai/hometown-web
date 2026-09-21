@@ -1,7 +1,7 @@
 export const SITE_NAME = "Hometown Web Services";
 export const SITE_URL = "https://www.hometownwebservicesar.com";
 export const SITE_DESCRIPTION =
-  "Arkansas web design for small businesses, contractors, service companies, restaurants, vacation rentals, and local shops, with local SEO structure and Google Business Profile support.";
+  "Arkansas web design, custom web app development, local SEO, Google Ads, and social media marketing for small businesses that need more calls, leads, bookings, and better online systems.";
 
 export const PHONE_DIGITS = "8708282562";
 export const PHONE_DISPLAY = "(870) 828-2562";

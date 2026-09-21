@@ -9,11 +9,23 @@ import { SITE_URL } from "@/lib/site";
 export const metadata: Metadata = createPageMetadata({
   title: "Arkansas Web Design Service Areas",
   description:
-    "Hometown Web Services builds small-business websites across Hot Springs, Arkadelphia, Glenwood, Malvern, Benton, Bryant, Little Rock, and nearby Arkansas communities.",
+    "Hometown Web Services is based in Amity and builds small-business websites across Glenwood, Hot Springs, Arkadelphia, Malvern, Benton, Bryant, Little Rock, and nearby Arkansas communities.",
   path: "/locations",
 });
 
 const southwestLocations = [
+  {
+    city: "Amity",
+    href: "/locations/amity-ar",
+    area: "Clark County",
+    text: "Hometown's home base for local small-business websites, app development, local SEO, Google Ads, and practical online marketing.",
+  },
+  {
+    city: "Glenwood",
+    href: "/locations/glenwood-ar",
+    area: "Pike County",
+    text: "Small-business and tourism-focused websites for contractors, cabins, restaurants, shops, and local services.",
+  },
   {
     city: "Hot Springs",
     href: "/locations/hot-springs-ar",
@@ -25,12 +37,6 @@ const southwestLocations = [
     href: "/locations/arkadelphia-ar",
     area: "Clark County",
     text: "Sites for local businesses serving Arkadelphia, Caddo Valley, DeGray Lake traffic, and nearby communities.",
-  },
-  {
-    city: "Glenwood",
-    href: "/locations/glenwood-ar",
-    area: "Pike County",
-    text: "Small-business and tourism-focused websites for contractors, cabins, restaurants, shops, and local services.",
   },
   {
     city: "Malvern",
@@ -63,7 +69,7 @@ const centralLocations = [
     city: "Little Rock",
     href: "/locations/little-rock-ar",
     area: "Pulaski County",
-    text: "Websites for businesses competing in a larger market where stronger proof, structure, and search targeting matter more.",
+    text: "Web design and local SEO for businesses competing in a larger market where stronger proof and search structure matter more.",
   },
   {
     city: "North Little Rock",
@@ -157,20 +163,20 @@ export default function LocationsPage() {
           <div className="relative z-10 mx-auto max-w-6xl">
             <p className="section-kicker mb-5">Arkansas service areas</p>
             <h1 className="max-w-4xl text-4xl leading-tight md:text-6xl">
-              Web design for Arkansas small businesses, from Southwest Arkansas to the Little Rock area.
+              Based in Amity and building for Arkansas small businesses from Southwest Arkansas to the Little Rock area.
             </h1>
             <p className="mt-7 max-w-3xl text-lg leading-8 text-[var(--text-soft)]">
-              Hometown Web Services is based in Amity and works with small
-              businesses across Arkansas. The strongest local pages are built
-              around real markets and real customer needs, not a giant list of
+              Hometown Web Services is actually based in Amity, Arkansas. The
+              local pages below are built around real markets, local industries,
+              and the kind of businesses in each area — not a giant list of
               copy-and-paste city pages.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link href="/free-preview" className="btn btn-primary">
-                Get a free preview
+              <Link href="/locations/amity-ar" className="btn btn-primary">
+                Start with Amity
               </Link>
               <Link href="/services" className="btn btn-secondary">
-                View website services
+                View all services
               </Link>
             </div>
           </div>
@@ -185,9 +191,9 @@ export default function LocationsPage() {
                   The core local markets Hometown knows best.
                 </h2>
                 <p className="mt-6 max-w-md leading-7 text-[var(--text-soft)]">
-                  These pages focus on the actual mix of local businesses,
-                  tourism, contractors, services, and customer traffic in each
-                  market.
+                  Amity is home base, with Glenwood, Arkadelphia, Hot Springs,
+                  Malvern, and nearby communities making up the strongest local
+                  service cluster.
                 </p>
               </div>
               <LocationGrid locations={southwestLocations} />
@@ -201,12 +207,12 @@ export default function LocationsPage() {
               <div>
                 <p className="section-kicker mb-4">Central Arkansas</p>
                 <h2 className="text-3xl leading-tight md:text-5xl">
-                  Website design for businesses competing in larger local markets.
+                  Website design and local SEO for businesses competing in larger markets.
                 </h2>
                 <p className="mt-6 max-w-md leading-7 text-[var(--text-soft)]">
                   Benton, Bryant, Little Rock, North Little Rock, and Maumelle
-                  usually mean more competition. The website needs clearer proof,
-                  better service structure, and stronger local search signals.
+                  usually mean more competition. The site needs clearer proof,
+                  stronger service structure, and better local search signals.
                 </p>
               </div>
               <LocationGrid locations={centralLocations} />

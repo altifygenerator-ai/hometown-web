@@ -10,9 +10,9 @@ export const hotSpringsLocation: LocationData = {
   url: `${siteUrl}/locations/hot-springs-ar`,
 
   metadata: createPageMetadata({
-    title: "Web Design in Hot Springs, AR",
+    title: "Hot Springs Web Design for Small Businesses",
     description:
-      "Web design and local SEO for Hot Springs contractors, cabins, vacation rentals, restaurants, cleaning companies, tourism businesses, and local services.",
+      "Local Arkansas web design for Hot Springs contractors, vacation rentals, restaurants, cleaning companies, tourism businesses, and service companies. Free website preview available.",
     path: "/locations/hot-springs-ar",
   }),
 
@@ -53,8 +53,8 @@ export const hotSpringsLocation: LocationData = {
       text: "Websites for remodelers, roofers, plumbers, landscapers, cleaners, dirt work companies, home service businesses, and other trades serving Hot Springs and nearby areas.",
     },
     {
-      title: "Cabin, rental, and tourism websites",
-      text: "Photo-first websites for cabins, Airbnbs, vacation rentals, restaurants, attractions, local guides, and businesses that rely on visitor traffic.",
+      title: "Cabin, rental, and tourism website design",
+      text: "Website design for cabin owners, Airbnbs, vacation rentals, restaurants, attractions, local guides, and businesses that rely on visitor traffic.",
     },
     {
       title: "Local SEO and Google structure",
@@ -102,7 +102,7 @@ export const hotSpringsLocation: LocationData = {
     {
       question: "Do you build websites for Hot Springs cabins and vacation rentals?",
       answer:
-        "Yes. I build photo-first websites for cabins, Airbnbs, vacation rentals, lake stays, boutique lodging, and rental owners who want a cleaner online presence beyond only Airbnb or Vrbo.",
+        "Yes. I build websites for cabin owners, Airbnbs, vacation rentals, lake stays, boutique lodging, and rental businesses that want a stronger branded presence beyond only Airbnb or Vrbo.",
     },
     {
       question: "Can you help Hot Springs businesses show up better on Google?",

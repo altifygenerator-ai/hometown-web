@@ -7,9 +7,39 @@ import { PHONE_CALL_URL, PHONE_DISPLAY } from "@/lib/site";
 
 const serviceLinks = [
   {
-    label: "All Website Services",
+    label: "All Services",
     href: "/services",
-    text: "Web design, local SEO, support, and Google-ready sites.",
+    text: "Websites, apps, SEO, ads, social media, and ongoing support.",
+  },
+  {
+    label: "Website Design",
+    href: "/services",
+    text: "Small-business websites built around trust, calls, and local search.",
+  },
+  {
+    label: "App Development",
+    href: "/app-development-arkansas",
+    text: "Web apps, SaaS products, dashboards, booking tools, and MVPs.",
+  },
+  {
+    label: "Custom Systems & Web Apps",
+    href: "/custom-business-systems",
+    text: "Admin dashboards, application flows, portals, and internal software.",
+  },
+  {
+    label: "Local SEO Services",
+    href: "/local-seo-arkansas",
+    text: "Google visibility, service-area structure, and local search support.",
+  },
+  {
+    label: "Google Ads Management",
+    href: "/google-ads-management-arkansas",
+    text: "Paid search campaigns, landing pages, tracking, and ongoing cleanup.",
+  },
+  {
+    label: "Social Media Marketing",
+    href: "/social-media-marketing-arkansas",
+    text: "Local social content, ad creative, Facebook and Instagram campaigns.",
   },
   {
     label: "Contractor Website Design",
@@ -19,27 +49,12 @@ const serviceLinks = [
   {
     label: "Vacation Rental Websites",
     href: "/vacation-rental-websites",
-    text: "Sites for cabins, Airbnbs, short-term rentals, and lodging.",
+    text: "Website design for rental owners, cabins, short-term stays, and lodging.",
   },
   {
-    label: "Custom Systems & Web Apps",
-    href: "/custom-business-systems",
-    text: "Admin dashboards, application flows, portals, and custom business software.",
-  },
-  {
-    label: "Website Redesigns",
+    label: "Website Redesigns & Maintenance",
     href: "/website-redesigns",
-    text: "Rebuild outdated sites without losing the parts that already work.",
-  },
-  {
-    label: "Website Maintenance",
-    href: "/website-maintenance",
-    text: "Ongoing updates, fixes, content changes, and site support.",
-  },
-  {
-    label: "Local SEO Services Arkansas",
-    href: "/local-seo-arkansas",
-    text: "Google visibility, local rankings, and SEO-focused structure.",
+    text: "Rebuild outdated sites and keep them current after launch.",
   },
 ];
 
@@ -49,16 +64,20 @@ const locationLinks = [
     href: "/locations",
   },
   {
+    label: "Amity Web Design",
+    href: "/locations/amity-ar",
+  },
+  {
+    label: "Glenwood Web Design",
+    href: "/locations/glenwood-ar",
+  },
+  {
     label: "Hot Springs Web Design",
     href: "/locations/hot-springs-ar",
   },
   {
     label: "Arkadelphia Web Design",
     href: "/locations/arkadelphia-ar",
-  },
-  {
-    label: "Glenwood Web Design",
-    href: "/locations/glenwood-ar",
   },
   {
     label: "Malvern Web Design",
@@ -96,7 +115,7 @@ export default function Header() {
               Hometown Web Services
             </span>
             <span className="hidden text-xs text-[var(--text-soft)] sm:block">
-              Arkansas web design & local SEO
+              Websites • Apps • Marketing
             </span>
           </div>
         </Link>
@@ -110,7 +129,7 @@ export default function Header() {
               href="/portfolio"
               className="transition hover:text-[var(--text-main)]"
             >
-              Website Portfolio
+              Portfolio
             </Link>
 
             <div
@@ -136,11 +155,11 @@ export default function Header() {
               </button>
 
               {servicesOpen && (
-                <div className="absolute left-1/2 top-full w-[320px] -translate-x-1/2 pt-4">
-                  <div className="card overflow-hidden p-2">
+                <div className="absolute left-1/2 top-full w-[340px] -translate-x-1/2 pt-4">
+                  <div className="card max-h-[76vh] overflow-y-auto p-2">
                     {serviceLinks.map((link) => (
                       <Link
-                        key={link.href}
+                        key={`${link.href}-${link.label}`}
                         href={link.href}
                         className="block rounded-2xl px-4 py-3 transition hover:bg-[var(--bg-alt)]"
                         onClick={() => setServicesOpen(false)}

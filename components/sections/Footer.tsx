@@ -8,34 +8,30 @@ import {
 } from "@/lib/site";
 
 const serviceLinks = [
-  { label: "Website Services", href: "/services" },
+  { label: "All Services", href: "/services" },
+  { label: "App Development", href: "/app-development-arkansas" },
+  { label: "Custom Systems & Web Apps", href: "/custom-business-systems" },
+  { label: "Local SEO Arkansas", href: "/local-seo-arkansas" },
+  { label: "Google Ads Management", href: "/google-ads-management-arkansas" },
+  { label: "Social Media Marketing", href: "/social-media-marketing-arkansas" },
+  { label: "Website Redesigns", href: "/website-redesigns" },
+  { label: "Website Maintenance", href: "/website-maintenance" },
+];
+
+const websiteLinks = [
   { label: "Free Website Preview", href: "/free-preview" },
   { label: "Contractor Websites", href: "/contractor-websites" },
   { label: "Vacation Rental Websites", href: "/vacation-rental-websites" },
-  { label: "Custom Systems & Web Apps", href: "/custom-business-systems" },
-  { label: "Website Redesigns", href: "/website-redesigns" },
-  { label: "Website Maintenance", href: "/website-maintenance" },
-  { label: "Local SEO Arkansas", href: "/local-seo-arkansas" },
-];
-
-const hotSpringsLinks = [
-  { label: "Hot Springs Web Design", href: "/locations/hot-springs-ar" },
-  {
-    label: "Hot Springs Contractor Websites",
-    href: "/hot-springs-contractor-websites",
-  },
-  {
-    label: "Hot Springs Vacation Rental Websites",
-    href: "/hot-springs-vacation-rental-websites",
-  },
+  { label: "Website Portfolio", href: "/portfolio" },
 ];
 
 const southwestArkansas = [
   { label: "All Service Areas", href: "/locations" },
-  { label: "Arkadelphia, AR", href: "/locations/arkadelphia-ar" },
+  { label: "Amity, AR", href: "/locations/amity-ar" },
   { label: "Glenwood, AR", href: "/locations/glenwood-ar" },
+  { label: "Arkadelphia, AR", href: "/locations/arkadelphia-ar" },
+  { label: "Hot Springs, AR", href: "/locations/hot-springs-ar" },
   { label: "Malvern, AR", href: "/locations/malvern-ar" },
-  { label: "Caddo Valley, AR", href: "/locations/caddo-valley-ar" },
 ];
 
 const centralArkansas = [
@@ -59,7 +55,7 @@ function FooterLinks({
       <div className="mt-4 flex flex-col gap-3 text-sm text-[var(--text-soft)]">
         {links.map((link) => (
           <Link
-            key={link.href}
+            key={`${link.href}-${link.label}`}
             href={link.href}
             className="hover:text-[var(--text-main)]"
           >
@@ -75,16 +71,16 @@ export default function Footer() {
   return (
     <footer className="border-t border-[var(--border-soft)] bg-white px-6 py-16">
       <div className="mx-auto max-w-6xl">
-        <div className="grid gap-10 md:grid-cols-[1.2fr_0.8fr_1fr_1fr_1fr]">
+        <div className="grid gap-10 md:grid-cols-[1.2fr_1fr_0.9fr_1fr_1fr]">
           <div>
             <Link href="/" className="text-base font-medium text-[var(--text-main)]">
               Hometown Web Services
             </Link>
 
             <p className="mt-2 max-w-sm text-sm leading-6 text-[var(--text-soft)]">
-              Arkansas web design, local SEO, custom systems, and Google-ready
-              websites for contractors, service businesses, vacation rentals,
-              and small local companies.
+              Arkansas websites, custom web apps, local SEO, Google Ads, and
+              social media marketing for small businesses that want practical
+              online help without the big-agency runaround.
             </p>
 
             <div className="mt-5 flex flex-col gap-2 text-sm text-[var(--text-soft)]">
@@ -124,7 +120,7 @@ export default function Footer() {
           </div>
 
           <FooterLinks title="Services" links={serviceLinks} />
-          <FooterLinks title="Hot Springs" links={hotSpringsLinks} />
+          <FooterLinks title="Website Work" links={websiteLinks} />
           <FooterLinks title="Southwest AR" links={southwestArkansas} />
           <FooterLinks title="Central AR" links={centralArkansas} />
         </div>

@@ -11,13 +11,15 @@ import FAQSection from "@/components/sections/FAQSection";
 import { homeFaqs } from "@/data/home-faqs";
 import VacationRentalPreview from "@/components/sections/VacationRentalPreview";
 import CustomSystemsPreview from "@/components/sections/CustomSystemsPreview";
+import MarketingPreview from "@/components/sections/MarketingPreview";
 import { createPageMetadata } from "@/lib/seo";
+
 const siteUrl = "https://www.hometownwebservicesar.com";
 
 export const metadata: Metadata = createPageMetadata({
   title: "Arkansas Web Design for Small Businesses",
   description:
-    "Custom Arkansas web design for contractors, service companies, restaurants, vacation rentals, shops, and small businesses that need more calls, trust, and a stronger Google presence.",
+    "Arkansas web design for small businesses, plus custom web apps, local SEO, Google Ads, and social media marketing when your business needs more than a basic website.",
   path: "/",
 });
 
@@ -29,7 +31,7 @@ const homeSchema = [
     url: siteUrl,
     name: "Arkansas Web Design for Small Businesses",
     description:
-      "Custom websites and local SEO for Arkansas small businesses that need more calls, leads, trust, and local visibility.",
+      "Custom websites, web apps, local SEO, Google Ads, and social media support for Arkansas small businesses.",
     isPartOf: {
       "@id": `${siteUrl}/#website`,
     },
@@ -71,7 +73,7 @@ export default function Page() {
       <ServicesPreview />
       <VacationRentalPreview />
       <CustomSystemsPreview />
-
+      <MarketingPreview />
       <Process />
       <Testimonials />
       <FAQSection />

@@ -1,114 +1,146 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/site";
 
-const previousContentUpdate = new Date("2026-07-24");
-const seoRelease = new Date("2026-09-03");
+const contentReviewed = new Date("2026-09-21T00:00:00-05:00");
 
 const locationSlugs = [
+  "amity-ar",
+  "glenwood-ar",
   "arkadelphia-ar",
   "hot-springs-ar",
-  "glenwood-ar",
+  "malvern-ar",
+  "caddo-valley-ar",
   "benton-ar",
   "bryant-ar",
   "little-rock-ar",
   "maumelle-ar",
-  "malvern-ar",
   "north-little-rock-ar",
-  "caddo-valley-ar",
 ];
+
+const priorityByLocation: Record<string, number> = {
+  "amity-ar": 0.95,
+  "glenwood-ar": 0.9,
+  "arkadelphia-ar": 0.9,
+  "hot-springs-ar": 0.94,
+  "malvern-ar": 0.78,
+  "caddo-valley-ar": 0.75,
+  "little-rock-ar": 0.84,
+  "benton-ar": 0.78,
+  "bryant-ar": 0.76,
+  "maumelle-ar": 0.72,
+  "north-little-rock-ar": 0.74,
+};
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const locationPages: MetadataRoute.Sitemap = locationSlugs.map((slug) => ({
     url: `${SITE_URL}/locations/${slug}`,
-    lastModified: previousContentUpdate,
+    lastModified: contentReviewed,
     changeFrequency: "monthly",
-    priority: slug === "hot-springs-ar" ? 0.85 : 0.7,
+    priority: priorityByLocation[slug] ?? 0.72,
   }));
 
   const corePages: MetadataRoute.Sitemap = [
     {
       url: SITE_URL,
-      lastModified: seoRelease,
+      lastModified: contentReviewed,
       changeFrequency: "weekly",
       priority: 1,
     },
     {
       url: `${SITE_URL}/services`,
-      lastModified: seoRelease,
+      lastModified: contentReviewed,
       changeFrequency: "monthly",
-      priority: 0.9,
+      priority: 0.96,
     },
     {
-      url: `${SITE_URL}/locations`,
-      lastModified: seoRelease,
+      url: `${SITE_URL}/app-development-arkansas`,
+      lastModified: contentReviewed,
       changeFrequency: "monthly",
-      priority: 0.85,
-    },
-    {
-      url: `${SITE_URL}/about`,
-      lastModified: seoRelease,
-      changeFrequency: "monthly",
-      priority: 0.7,
+      priority: 0.94,
     },
     {
       url: `${SITE_URL}/custom-business-systems`,
-      lastModified: seoRelease,
-      changeFrequency: "monthly",
-      priority: 0.88,
-    },
-    {
-      url: `${SITE_URL}/website-redesigns`,
-      lastModified: seoRelease,
-      changeFrequency: "monthly",
-      priority: 0.85,
-    },
-    {
-      url: `${SITE_URL}/website-maintenance`,
-      lastModified: seoRelease,
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: `${SITE_URL}/free-preview`,
-      lastModified: previousContentUpdate,
-      changeFrequency: "monthly",
-      priority: 0.9,
-    },
-    {
-      url: `${SITE_URL}/contractor-websites`,
-      lastModified: previousContentUpdate,
-      changeFrequency: "monthly",
-      priority: 0.9,
-    },
-    {
-      url: `${SITE_URL}/vacation-rental-websites`,
-      lastModified: previousContentUpdate,
+      lastModified: contentReviewed,
       changeFrequency: "monthly",
       priority: 0.9,
     },
     {
       url: `${SITE_URL}/local-seo-arkansas`,
-      lastModified: previousContentUpdate,
+      lastModified: contentReviewed,
+      changeFrequency: "monthly",
+      priority: 0.94,
+    },
+    {
+      url: `${SITE_URL}/google-ads-management-arkansas`,
+      lastModified: contentReviewed,
+      changeFrequency: "monthly",
+      priority: 0.92,
+    },
+    {
+      url: `${SITE_URL}/social-media-marketing-arkansas`,
+      lastModified: contentReviewed,
       changeFrequency: "monthly",
       priority: 0.9,
     },
     {
-      url: `${SITE_URL}/hot-springs-contractor-websites`,
-      lastModified: previousContentUpdate,
+      url: `${SITE_URL}/locations`,
+      lastModified: contentReviewed,
       changeFrequency: "monthly",
-      priority: 0.85,
+      priority: 0.9,
+    },
+    {
+      url: `${SITE_URL}/contractor-websites`,
+      lastModified: contentReviewed,
+      changeFrequency: "monthly",
+      priority: 0.9,
+    },
+    {
+      url: `${SITE_URL}/vacation-rental-websites`,
+      lastModified: contentReviewed,
+      changeFrequency: "monthly",
+      priority: 0.86,
+    },
+    {
+      url: `${SITE_URL}/hot-springs-contractor-websites`,
+      lastModified: contentReviewed,
+      changeFrequency: "monthly",
+      priority: 0.86,
     },
     {
       url: `${SITE_URL}/hot-springs-vacation-rental-websites`,
-      lastModified: previousContentUpdate,
+      lastModified: contentReviewed,
       changeFrequency: "monthly",
-      priority: 0.85,
+      priority: 0.82,
+    },
+    {
+      url: `${SITE_URL}/website-redesigns`,
+      lastModified: contentReviewed,
+      changeFrequency: "monthly",
+      priority: 0.82,
+    },
+    {
+      url: `${SITE_URL}/website-maintenance`,
+      lastModified: contentReviewed,
+      changeFrequency: "monthly",
+      priority: 0.78,
+    },
+    {
+      url: `${SITE_URL}/free-preview`,
+      lastModified: contentReviewed,
+      changeFrequency: "monthly",
+      priority: 0.88,
     },
     {
       url: `${SITE_URL}/portfolio`,
-      lastModified: previousContentUpdate,
+      lastModified: contentReviewed,
       changeFrequency: "monthly",
-      priority: 0.8,
+      priority: 0.82,
+    },
+    {
+      url: `${SITE_URL}/about`,
+      lastModified: contentReviewed,
+      changeFrequency: "monthly",
+      priority: 0.72,
     },
   ];
 

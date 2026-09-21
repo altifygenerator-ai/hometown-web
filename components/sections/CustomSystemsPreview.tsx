@@ -4,10 +4,10 @@ import { motion } from "framer-motion";
 import Link from "next/link";
 
 const highlights = [
+  "Custom web apps and SaaS-style products",
   "Application flows and intake systems",
   "Admin dashboards and staff portals",
-  "Booking logic and management tools",
-  "Custom internal tools and SaaS-style web apps",
+  "Booking logic, customer tools, and internal workflows",
 ];
 
 export default function CustomSystemsPreview() {
@@ -22,18 +22,18 @@ export default function CustomSystemsPreview() {
           className="grid gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-end"
         >
           <div>
-            <p className="section-kicker mb-4">More than websites</p>
+            <p className="section-kicker mb-4">App development & custom systems</p>
             <h2 className="max-w-2xl text-4xl leading-tight md:text-6xl">
-              Need the workflow, dashboard, or app behind the website too?
+              I build the app, dashboard, or workflow behind the website too.
             </h2>
           </div>
 
           <div>
             <p className="text-lg leading-8 text-[var(--text-soft)]">
-              Some projects need more than a cleaner website. They need a real
-              system behind them. That can mean applications, dashboards,
-              customer portals, booking tools, internal software, or a full
-              web app built around how the business actually runs.
+              Webvidence and SoftWeek are current product examples, and Clark
+              Transportation shows the business-system side. These are real
+              builds with saved data, workflows, dashboards, forms, accounts,
+              and repeat use — not just app mockups.
             </p>
           </div>
         </motion.div>
@@ -43,32 +43,44 @@ export default function CustomSystemsPreview() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-80px" }}
           transition={{ duration: 0.6, delay: 0.1 }}
-          className="mt-14 grid gap-8 lg:grid-cols-[1.02fr_0.98fr]"
+          className="mt-14 grid gap-8 lg:grid-cols-[1.08fr_0.92fr]"
         >
           <div className="overflow-hidden rounded-[2.25rem] border border-[var(--border-soft)] bg-white shadow-[var(--shadow-soft)]">
-            <div className="grid gap-4 p-6 md:grid-cols-2">
+            <div className="grid gap-4 p-6 md:grid-cols-3">
               <div className="rounded-[1.5rem] border border-[var(--border-soft)] bg-[var(--bg-alt)] p-5">
-                <p className="text-xs text-[var(--text-soft)]">Business system proof</p>
-                <h3 className="mt-3 text-2xl">Clark Transportation Services</h3>
+                <p className="text-xs text-[var(--text-soft)]">SaaS proof</p>
+                <h3 className="mt-3 text-2xl">Webvidence</h3>
                 <p className="mt-3 text-sm leading-6 text-[var(--text-soft)]">
-                  Driver application flow, recruiting site integration, admin
-                  tools, and organized applicant handling.
+                  Prospecting workflow, evidence-backed outreach, pipeline
+                  tracking, settings, and repeat-use product logic.
                 </p>
               </div>
 
               <div className="rounded-[1.5rem] border border-[var(--border-soft)] bg-[var(--bg-alt)] p-5">
-                <p className="text-xs text-[var(--text-soft)]">App proof</p>
-                <h3 className="mt-3 text-2xl">Webvidence</h3>
+                <p className="text-xs text-[var(--text-soft)]">Productivity app</p>
+                <h3 className="mt-3 text-2xl">SoftWeek</h3>
                 <p className="mt-3 text-sm leading-6 text-[var(--text-soft)]">
-                  Prospecting workflow, evidence-backed outreach, tracking, and
-                  app-style repeat use.
+                  Flexible weekly planning, saved weeks, child views, status
+                  tracking, and a calmer app-first workflow.
+                </p>
+              </div>
+
+              <div className="rounded-[1.5rem] border border-[var(--border-soft)] bg-[var(--bg-alt)] p-5">
+                <p className="text-xs text-[var(--text-soft)]">Business system</p>
+                <h3 className="mt-3 text-2xl">Clark Transportation</h3>
+                <p className="mt-3 text-sm leading-6 text-[var(--text-soft)]">
+                  Recruiting flow, applications, protected admin tools, and
+                  organized applicant management.
                 </p>
               </div>
             </div>
 
-            <div className="border-t border-[var(--border-soft)] p-6">
+            <div className="flex flex-wrap gap-3 border-t border-[var(--border-soft)] p-6">
+              <Link href="/app-development-arkansas" className="btn btn-primary">
+                See app development
+              </Link>
               <Link href="/custom-business-systems" className="btn btn-secondary">
-                See custom systems and web apps
+                See business systems
               </Link>
             </div>
           </div>

@@ -1,3 +1,4 @@
+export { amityLocation } from "./amity";
 export { arkadelphiaLocation } from "./arkadelphia";
 export { hotSpringsLocation } from "./hot-springs";
 export { glenwoodLocation } from "./glenwood";
