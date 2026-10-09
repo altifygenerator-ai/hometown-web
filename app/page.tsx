@@ -17,9 +17,9 @@ import { createPageMetadata } from "@/lib/seo";
 const siteUrl = "https://www.hometownwebservicesar.com";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Arkansas Web Design for Small Businesses",
+  title: "Small Business Web Design in Arkansas",
   description:
-    "Arkansas web design for small businesses, plus custom web apps, local SEO, Google Ads, and social media marketing when your business needs more than a basic website.",
+    "Affordable Arkansas websites for small businesses, plus custom web apps, local SEO and Google Ads. Based in Amity and serving Hot Springs and surrounding towns.",
   path: "/",
 });
 
@@ -29,7 +29,7 @@ const homeSchema = [
     "@type": "WebPage",
     "@id": `${siteUrl}/#webpage`,
     url: siteUrl,
-    name: "Arkansas Web Design for Small Businesses",
+    name: "Small Business Web Design in Arkansas",
     description:
       "Custom websites, web apps, local SEO, Google Ads, and social media support for Arkansas small businesses.",
     isPartOf: {
