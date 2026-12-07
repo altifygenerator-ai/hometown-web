@@ -51,6 +51,7 @@ export default function ProjectCard({ project, index }: any) {
                 src={imageSrc}
                 alt={project.title || "Portfolio project"}
                 fill
+                sizes="(max-width: 768px) 100vw, 50vw"
                 className="object-cover transition duration-500 group-hover:scale-[1.02]"
               />
             ) : (

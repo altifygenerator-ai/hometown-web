@@ -5,18 +5,18 @@ import Link from "next/link";
 
 const projects = [
   {
-    title: "TrueClean Solutions",
-    label: "Exterior Cleaning Website",
+    title: "Mayo’s Home Remodeling",
+    label: "Live contractor website · Hot Springs",
     description:
-      "A bold service business site built to make soft washing, exterior cleaning, concrete cleaning, and quote requests easy to understand and act on.",
-    video: "/videos/truecleanlive.mp4",
+      "A local remodeling website with dedicated service pages, project photos, before-and-after examples and a simple quote request.",
+    video: "/videos/mayos.mp4",
   },
   {
-    title: "Lakes Area R&R",
-    label: "Local Business Rebuild",
+    title: "Lyn & Lili’s Tidy House",
+    label: "Family business website",
     description:
-      "A cleaner rebuild for a recreation business, organizing rentals, local links, shopping, coffee, and visitor info into one easier site.",
-    video: "/videos/lakesrnrlive.mp4",
+      "A local cleaning website with service and city pages, starting prices and online quote requests.",
+    video: "/videos/lynnlilisdemo.mp4",
   },
   {
     title: "Arkansas Geek",
@@ -51,7 +51,7 @@ export default function FeaturedWork() {
             <p className="section-kicker mb-4">Selected work</p>
 
             <h2 className="text-balance text-4xl leading-tight md:text-6xl">
-              Website demos built around how local customers actually decide.
+              Real websites for everyday businesses.
             </h2>
 
             <p className="mt-6 max-w-2xl text-lg leading-8 text-[var(--text-soft)]">
@@ -121,6 +121,20 @@ export default function FeaturedWork() {
           </Link>
         </motion.div>
 
+        <article className="mt-8 rounded-[2rem] bg-[var(--text-main)] p-7 text-white md:p-10">
+          <p className="text-sm font-medium text-white/70">Featured platform · independent product</p>
+          <h3 className="mt-3 text-3xl text-white md:text-5xl">Find A Place Booking</h3>
+          <p className="mt-4 max-w-3xl leading-8 text-white/80">
+            A live vacation rental marketplace with guest search, property listings, reservation workflows,
+            host dashboards, availability calendars and Stripe payment integration. It shows what I can
+            build when a business needs more than a website.
+          </p>
+          <p className="mt-3 text-sm text-white/75">You do not need a platform this size to work with me. Simple small business websites still start at $200.</p>
+          <div className="mt-6 flex flex-wrap gap-4">
+            <a href="https://www.findaplacebooking.com/" target="_blank" rel="noreferrer" className="rounded-full bg-white px-5 py-3 text-sm font-semibold text-black">Visit Find A Place Booking ↗</a>
+            <Link href="/custom-business-systems" className="rounded-full border border-white/50 px-5 py-3 text-sm font-semibold text-white">Explore custom systems</Link>
+          </div>
+        </article>
         <div className="mt-8 grid gap-8 md:grid-cols-2">
           {projects.slice(1).map((project, index) => (
             <motion.div

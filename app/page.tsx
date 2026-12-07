@@ -19,7 +19,7 @@ const siteUrl = "https://www.hometownwebservicesar.com";
 export const metadata: Metadata = createPageMetadata({
   title: "Small Business Web Design in Arkansas",
   description:
-    "Affordable Arkansas websites for small businesses, plus custom web apps, local SEO and Google Ads. Based in Amity and serving Hot Springs and surrounding towns.",
+    "Arkansas small business websites from $200, plus local SEO, custom booking systems and web apps. Based in Amity, serving Hot Springs and surrounding areas.",
   path: "/",
 });
 

@@ -64,7 +64,7 @@ const faqs = [
   {
     question: "Do you already have app examples?",
     answer:
-      "Yes. Webvidence is a prospecting and outreach workflow app, SoftWeek is a flexible weekly planning product, and other Hometown builds include recruiting and admin systems for real businesses.",
+      "Yes. Find A Place Booking is a live vacation rental marketplace. Webvidence is a prospecting app, SoftWeek is a homeschool curriculum planner, and other Hometown builds include recruiting and admin systems.",
   },
 ];
 
@@ -211,7 +211,7 @@ export default function AppDevelopmentPage() {
               <div>
                 <p className="section-kicker mb-4">Current product proof</p>
                 <h2 className="text-4xl leading-tight md:text-6xl">
-                  Webvidence and SoftWeek are actual working product builds.
+                  Real booking platforms and working web apps.
                 </h2>
               </div>
               <p className="max-w-2xl text-lg leading-8 text-[var(--text-soft)]">
@@ -221,6 +221,12 @@ export default function AppDevelopmentPage() {
               </p>
             </div>
 
+            <article className="mb-8 rounded-[2rem] border border-[var(--border-soft)] bg-white p-7 shadow-[var(--shadow-soft)]">
+              <p className="section-kicker mb-4">Live platform · Find A Place Booking</p>
+              <h3 className="text-3xl">A reservation marketplace for independent lodging hosts.</h3>
+              <p className="mt-4 max-w-3xl leading-8 text-[var(--text-soft)]">Guest search, property listings, availability calendars, reservation workflows, host dashboards and Stripe payment integration. Smaller businesses can benefit from the same building blocks without needing a marketplace of their own.</p>
+              <div className="mt-5 flex flex-wrap gap-4"><a href="https://www.findaplacebooking.com/" className="btn btn-primary" target="_blank" rel="noreferrer">Visit live platform</a><Link href="/portfolio" className="btn btn-secondary">See more work</Link></div>
+            </article>
             <div className="grid gap-8 lg:grid-cols-2">
               <article className="overflow-hidden rounded-[2rem] border border-[var(--border-soft)] bg-white shadow-[var(--shadow-soft)]">
                 <div className="grid gap-3 p-3 sm:grid-cols-2">
