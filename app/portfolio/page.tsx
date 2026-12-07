@@ -523,7 +523,6 @@ const portfolioSections: PortfolioSectionData[] = [
 ];
 
 const allProjects: PortfolioProject[] = [
-  ...featuredProjects,
   ...ownedServiceProjects,
   ...liveClientProjects,
   ...contractorAndServiceDemos,

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import PortfolioMedia from "@/components/PortfolioMedia";
 import Header from "@/components/sections/Header";
 import Footer from "@/components/sections/Footer";
 import { createPageMetadata } from "@/lib/seo";
@@ -346,6 +347,7 @@ export default function CustomBusinessSystemsPage() {
 
             <div className="grid gap-14">
               <article className="rounded-[2.5rem] border border-[var(--border-soft)] bg-white p-6 shadow-[var(--shadow-soft)] md:p-8">
+                <div className="mb-6 max-w-3xl overflow-hidden rounded-2xl border border-[var(--border-soft)]"><PortfolioMedia title="Find A Place Booking" url="https://www.findaplacebooking.com/" /></div>
                 <p className="section-kicker mb-4">Find A Place Booking · live platform</p>
                 <h3 className="text-3xl leading-tight md:text-5xl">Booking, payments and host management in one place.</h3>
                 <p className="mt-6 max-w-3xl leading-8 text-[var(--text-soft)]">Find A Place Booking combines guest search and property listings with reservation workflows, availability calendars, host dashboards and Stripe payment integration. For a smaller business, these same capabilities can be scoped to a simple booking calendar, online payments or a private management dashboard.</p>

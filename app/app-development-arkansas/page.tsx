@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import PortfolioMedia from "@/components/PortfolioMedia";
 import Header from "@/components/sections/Header";
 import Footer from "@/components/sections/Footer";
 import { createPageMetadata } from "@/lib/seo";
@@ -222,7 +223,8 @@ export default function AppDevelopmentPage() {
             </div>
 
             <article className="mb-8 rounded-[2rem] border border-[var(--border-soft)] bg-white p-7 shadow-[var(--shadow-soft)]">
-              <p className="section-kicker mb-4">Live platform · Find A Place Booking</p>
+              <div className="mb-6 max-w-3xl overflow-hidden rounded-2xl border border-[var(--border-soft)]"><PortfolioMedia title="Find A Place Booking" url="https://www.findaplacebooking.com/" /></div>
+                <p className="section-kicker mb-4">Live platform · Find A Place Booking</p>
               <h3 className="text-3xl">A reservation marketplace for independent lodging hosts.</h3>
               <p className="mt-4 max-w-3xl leading-8 text-[var(--text-soft)]">Guest search, property listings, availability calendars, reservation workflows, host dashboards and Stripe payment integration. Smaller businesses can benefit from the same building blocks without needing a marketplace of their own.</p>
               <div className="mt-5 flex flex-wrap gap-4"><a href="https://www.findaplacebooking.com/" className="btn btn-primary" target="_blank" rel="noreferrer">Visit live platform</a><Link href="/portfolio" className="btn btn-secondary">See more work</Link></div>

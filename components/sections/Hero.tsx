@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import PortfolioMedia from "@/components/PortfolioMedia";
 import { PHONE_CALL_URL, PHONE_DISPLAY, PHONE_TEXT_URL } from "@/lib/site";
 import { motion } from "framer-motion";
 
@@ -46,6 +47,7 @@ export default function Hero() {
               <Link href="/portfolio" className="btn btn-secondary">
                 See my recent work
               </Link>
+              <Link href="/services#pricing" className="text-sm font-medium underline underline-offset-4">See pricing</Link>
             </div>
 
             <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-[var(--text-soft)]">
@@ -85,33 +87,12 @@ export default function Hero() {
             <div className="absolute -inset-4 rounded-[2.5rem] bg-[var(--accent)] opacity-[0.07] blur-2xl" />
 
             <div className="relative rounded-[2.25rem] border border-[var(--border-soft)] bg-white p-3 shadow-[var(--shadow-strong)]">
-              <div className="video-card h-[360px] md:h-[520px]">
-                <video
-                  src="/videos/newatlivingwaterfinished.mp4"
-                  autoPlay
-                  muted
-                  loop
-                  playsInline
-                  preload="metadata"
-                  poster="/og-image.png"
-                  className="hero-demo-video"
-                />
-
-                <div className="absolute bottom-0 left-0 z-20 p-5 md:p-7">
-                  <div className="max-w-md rounded-2xl border border-white/10 bg-black/65 p-5 shadow-2xl backdrop-blur-md md:p-6">
-                    <p className="text-xs font-semibold uppercase tracking-[0.18em] text-white/70">
-                      At Living Water Cabins · website example
-                    </p>
-
-                    <h2 className="mt-3 text-2xl leading-tight text-white md:text-4xl">
-                      See the direction first, then decide if it fits.
-                    </h2>
-
-                    <p className="mt-3 text-sm leading-6 text-white/75">
-                      For websites, I can build a real working preview so you
-                      have something concrete to judge before committing.
-                    </p>
-                  </div>
+              <div className="overflow-hidden rounded-[1.7rem]">
+                <PortfolioMedia title="At Living Water Cabins" url="https://atlivingwatercabins.com/" image="/og-image.png" video="/videos/newatlivingwaterfinished.mp4" eager />
+                <div className="p-5">
+                  <p className="text-xs font-semibold uppercase tracking-wider text-[var(--text-soft)]">Live client website · At Living Water Cabins</p>
+                  <h2 className="mt-2 text-2xl leading-tight">See the kind of site I can build for you.</h2>
+                  <a href="https://atlivingwatercabins.com/" target="_blank" rel="noreferrer" className="mt-3 inline-block text-sm underline underline-offset-4">Visit the live site ↗</a>
                 </div>
               </div>
             </div>

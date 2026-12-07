@@ -1,158 +1,31 @@
-"use client";
-
-import { motion } from "framer-motion";
-
+import Link from "next/link";
 const tiers = [
-  {
-    name: "Starter",
-    price: "$300–$500",
-    desc: "Simple one-page site to get your business online with a clean, professional presence.",
-    features: [
-      "One-page website",
-      "Mobile-friendly layout",
-      "Basic SEO setup",
-      "Contact buttons",
-    ],
-  },
-  {
-    name: "Growth",
-    price: "$600–$900",
-    desc: "Multi-page site built for businesses that need more trust, structure, and lead flow.",
-    highlight: true,
-    features: [
-      "Multi-page website",
-      "Service sections/pages",
-      "Local SEO structure",
-      "Free revisions",
-    ],
-  },
-  {
-    name: "Full Setup",
-    price: "$1100–$2000",
-    desc: "Full build with stronger structure, more polish, and a more complete online presence.",
-    features: [
-      "Full custom build",
-      "Advanced page structure",
-      "Google-focused setup",
-      "Launch support",
-    ],
-  },
+  { name: "Basic small-business website", price: "$200", desc: "A simple professional site for a business that needs to get online.", features: ["Mobile-friendly page", "Basic SEO", "Service and contact information"] },
+  { name: "Multi-page website + local SEO", price: "$500", desc: "For businesses with several services or locations.", features: ["Dedicated service pages", "Local search structure", "Quote or contact flow"] },
+  { name: "Direct-booking website", price: "$750", desc: "For cabins, rentals and businesses that take reservations.", features: ["Property or service pages", "Booking setup or integration", "Availability and inquiry flow"] },
+  { name: "E-commerce website", price: "$1,000", desc: "An online shop built around your products and customers.", features: ["Product catalog", "Cart and checkout", "Payment integration"] },
+  { name: "Custom business management system", price: "$1,500", desc: "A focused tool that helps you run the business.", features: ["Dashboard or portal", "Forms and saved data", "Workflow built around your needs"] },
+  { name: "Custom platform or SaaS app", price: "$3,000+", desc: "A scoped first version of a larger application or marketplace.", features: ["Accounts and workflows", "Custom functionality", "Staged development"] },
 ];
-
 export default function PricingSection() {
   return (
-    <section className="relative overflow-hidden py-24 md:py-28">
-      <div className="pointer-events-none absolute right-[-140px] top-[-120px] h-[380px] w-[380px] rounded-full bg-[var(--accent)] opacity-[0.04] blur-[120px]" />
-
-      <div className="relative z-10 mx-auto max-w-6xl px-6">
-        {/* INTRO */}
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-80px" }}
-          transition={{ duration: 0.5 }}
-          className="grid gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-end"
-        >
-          <div>
-            <p className="mb-4 text-sm text-[var(--text-soft)]">
-              Pricing
-            </p>
-
-            <h2 className="max-w-xl text-3xl leading-tight md:text-5xl">
-              Simple pricing that makes sense.
-            </h2>
-          </div>
-
-          <p className="max-w-2xl text-lg leading-relaxed text-[var(--text-soft)]">
-            Every site is built around your business, so pricing can vary a bit,
-            but these ranges give you a clear idea of what to expect before we
-            ever start.
-          </p>
-        </motion.div>
-
-        {/* PRICING GRID */}
-        <div className="mt-12 grid gap-5 lg:grid-cols-3">
-          {tiers.map((tier, i) => (
-            <motion.div
-              key={tier.name}
-              initial={{ opacity: 0, y: 35 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-80px" }}
-              transition={{ duration: 0.5, delay: i * 0.08 }}
-              className={`relative overflow-hidden rounded-[2rem] border p-6 md:p-7 ${
-                tier.highlight
-                  ? "border-[var(--text-main)] bg-[var(--text-main)] text-white"
-                  : "border-[var(--border-soft)] bg-[var(--bg-card)]"
-              }`}
-            >
-              {tier.highlight && (
-                <div className="mb-6 inline-flex rounded-full bg-white/10 px-4 py-2 text-xs text-white/75">
-                  Most common
-                </div>
-              )}
-
-              <div>
-                <h3 className="text-2xl">{tier.name}</h3>
-
-                <p
-                  className={`mt-3 text-3xl ${
-                    tier.highlight ? "text-white" : "text-[var(--text-main)]"
-                  }`}
-                >
-                  {tier.price}
-                </p>
-
-                <p
-                  className={`mt-4 leading-relaxed ${
-                    tier.highlight
-                      ? "text-white/70"
-                      : "text-[var(--text-soft)]"
-                  }`}
-                >
-                  {tier.desc}
-                </p>
-              </div>
-
-              <div
-                className={`mt-8 space-y-3 border-t pt-6 ${
-                  tier.highlight ? "border-white/15" : "border-[var(--border-soft)]"
-                }`}
-              >
-                {tier.features.map((feature) => (
-                  <div
-                    key={feature}
-                    className={`text-sm ${
-                      tier.highlight
-                        ? "text-white/70"
-                        : "text-[var(--text-soft)]"
-                    }`}
-                  >
-                    {feature}
-                  </div>
-                ))}
-              </div>
-            </motion.div>
+    <section className="py-20 md:py-24">
+      <div className="mx-auto max-w-6xl px-6">
+        <p className="section-kicker mb-4">Starting prices</p>
+        <h2 className="max-w-3xl text-3xl leading-tight md:text-5xl">Start with what your business actually needs.</h2>
+        <p className="mt-5 max-w-3xl leading-8 text-[var(--text-soft)]">You can start small and add to your site as your business grows. These are starting build prices, not fixed quotes for every project. Hosting, maintenance, third-party fees and additional features are discussed separately before work begins.</p>
+        <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+          {tiers.map(tier => (
+            <article key={tier.name} className="flex flex-col rounded-[2rem] border border-[var(--border-soft)] bg-[var(--bg-card)] p-6">
+              <h3 className="text-xl">{tier.name}</h3>
+              <p className="mt-3 text-3xl"><span className="mr-2 text-sm text-[var(--text-soft)]">From</span>{tier.price}</p>
+              <p className="mt-3 text-sm leading-7 text-[var(--text-soft)]">{tier.desc}</p>
+              <ul className="mt-5 flex-1 space-y-2 border-t border-[var(--border-soft)] pt-4 text-sm text-[var(--text-soft)]">{tier.features.map(feature => <li key={feature}>• {feature}</li>)}</ul>
+              <Link href="/free-preview" className="btn btn-secondary mt-6">Discuss your project</Link>
+            </article>
           ))}
         </div>
-
-        {/* NOTE STRIP */}
-        <motion.div
-          initial={{ opacity: 0, y: 35 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-80px" }}
-          transition={{ duration: 0.5, delay: 0.2 }}
-          className="mt-8 grid gap-6 border-t border-[var(--border-soft)] pt-8 md:grid-cols-[0.8fr_1.2fr]"
-        >
-          <p className="text-sm text-[var(--text-soft)]">
-            Not sure which one fits?
-          </p>
-
-          <p className="max-w-3xl leading-relaxed text-[var(--text-soft)]">
-            Send me your business info and I can tell you which setup makes the
-            most sense. I’ll keep it straightforward and won’t push a bigger
-            package if a smaller site would do the job.
-          </p>
-        </motion.div>
+        <p className="mt-7 text-sm leading-7 text-[var(--text-soft)]">Not sure which option fits? Tell me what you do and what you need. I won’t push a bigger build if a smaller one will do the job.</p>
       </div>
     </section>
   );
