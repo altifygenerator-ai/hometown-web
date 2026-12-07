@@ -23,6 +23,8 @@ const websiteLinks = [
   { label: "Contractor Websites", href: "/contractor-websites" },
   { label: "Vacation Rental Websites", href: "/vacation-rental-websites" },
   { label: "Website Portfolio", href: "/portfolio" },
+  { label: "Project Case Studies", href: "/case-studies" },
+  { label: "Website Buyer Guides", href: "/guides" },
 ];
 
 const southwestArkansas = [

@@ -1,3 +1,4 @@
+import EditorialLinks from "@/components/EditorialLinks";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -177,11 +178,10 @@ export default function HotSpringsVacationRentalWebsitesPage() {
                 <div className="overflow-hidden rounded-[1.75rem] bg-black">
                   <video
                     src="/videos/hotsprings.mp4"
-                    autoPlay
+                    controls
                     muted
-                    loop
                     playsInline
-                    preload="metadata"
+                    preload="none"
                     poster="/og-image.png"
                     className="h-[360px] w-full object-cover md:h-[520px]"
                   />
@@ -498,6 +498,7 @@ export default function HotSpringsVacationRentalWebsitesPage() {
       </section>
 
       <Footer />
-    </main>
+    <EditorialLinks cases={["at-living-water-cabins","find-a-place-booking"]} guides={["direct-booking-website-for-cabins"]} heading="Examples for Arkansas lodging owners" />
+      </main>
   );
 }

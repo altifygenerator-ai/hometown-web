@@ -2,6 +2,7 @@ import "./globals.css";
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import { Analytics } from "@vercel/analytics/react";
+import ContactTracking from "@/components/ContactTracking";
 import {
   BUSINESS_CITY,
   BUSINESS_COUNTRY,
@@ -172,6 +173,7 @@ export default function RootLayout({
         />
         {children}
         <Analytics />
+        <ContactTracking />
       </body>
     </html>
   );

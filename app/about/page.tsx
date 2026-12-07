@@ -1,3 +1,4 @@
+import EditorialLinks from "@/components/EditorialLinks";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/sections/Header";
@@ -207,7 +208,8 @@ export default function AboutPage() {
           </div>
         </section>
 
-        <CTA />
+        <EditorialLinks cases={["red-dirt-property-services","find-a-place-booking"]} guides={[]} heading="My experience as a business owner and developer" />
+      <CTA />
       </main>
       <Footer />
     </>

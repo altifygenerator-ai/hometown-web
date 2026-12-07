@@ -1,6 +1,7 @@
 "use client";
 
 import { FormEvent, useMemo, useState } from "react";
+import { track } from "@vercel/analytics";
 import { PHONE_DASHED, PHONE_TEXT_URL } from "@/lib/site";
 
 const businessTypes = [
@@ -103,6 +104,7 @@ ${form.notes || "Not provided"}`;
       }
 
       setStatus("success");
+      try { track("quote_request_completed"); } catch { /* analytics must not affect form submission */ }
       setForm(initialForm);
     } catch (error) {
       setStatus("error");

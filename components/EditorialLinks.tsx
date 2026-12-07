@@ -1,0 +1,7 @@
+import Link from "next/link";
+import { caseStudies, buyerGuides } from "@/data/editorial";
+export default function EditorialLinks({ cases = [], guides = [], heading = "See how it works in practice" }: { cases?: string[]; guides?: string[]; heading?: string }) {
+  const items = [...caseStudies.filter(x => cases.includes(x.slug)).map(x => ({href:"/case-studies/"+x.slug,title:x.title,description:x.intro})), ...buyerGuides.filter(x => guides.includes(x.slug)).map(x => ({href:"/guides/"+x.slug,title:x.title,description:x.intro}))];
+  if (!items.length) return null;
+  return <section className="border-y border-[var(--border-soft)] bg-[var(--bg-alt)] px-6 py-16 md:py-20"><div className="mx-auto max-w-6xl"><p className="section-kicker mb-3">Real work and practical advice</p><h2 className="text-3xl leading-tight md:text-4xl">{heading}</h2><div className="mt-8 grid gap-4 md:grid-cols-2">{items.map(item=><article key={item.href} className="rounded-2xl border border-[var(--border-soft)] bg-white p-5"><h3 className="text-xl"><Link href={item.href} className="underline underline-offset-4">{item.title}</Link></h3><p className="mt-3 text-sm leading-7 text-[var(--text-soft)]">{item.description}</p></article>)}</div><div className="mt-6 flex flex-wrap gap-4"><Link href="/case-studies" className="btn btn-secondary">All case studies</Link><Link href="/guides" className="btn btn-secondary">Website buyer guides</Link></div></div></section>;
+}

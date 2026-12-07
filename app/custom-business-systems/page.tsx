@@ -1,3 +1,4 @@
+import EditorialLinks from "@/components/EditorialLinks";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -529,6 +530,7 @@ export default function CustomBusinessSystemsPage() {
             </div>
           </div>
         </section>
+      <EditorialLinks cases={["find-a-place-booking","webvidence","hometown-card-shop"]} guides={[]} heading="How real business software is built" />
       </main>
 
       <Footer />

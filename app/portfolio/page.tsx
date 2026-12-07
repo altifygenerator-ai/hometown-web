@@ -1,3 +1,4 @@
+import EditorialLinks from "@/components/EditorialLinks";
 import type { Metadata } from "next";
 import Header from "@/components/sections/Header";
 import Footer from "@/components/sections/Footer";
@@ -27,7 +28,7 @@ type PortfolioSectionData = {
 };
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Arkansas Web Design Portfolio",
+  title: "Arkansas Web Design Portfolio – Websites & Apps",
   description:
     "Explore live client websites, Find A Place Booking, custom web apps, e-commerce platforms and local business projects by Hometown Web Services.",
   path: "/portfolio",
@@ -747,6 +748,7 @@ export default function PortfolioPage() {
             </div>
           </div>
         </section>
+      <EditorialLinks cases={["find-a-place-booking","mayos-home-remodeling","at-living-water-cabins","red-dirt-property-services","lyn-and-lilis-tidy-house","natural-state-tourism-project","hometown-card-shop","webvidence"]} guides={[]} heading="Read the stories behind the builds" />
       </main>
 
       <Footer />

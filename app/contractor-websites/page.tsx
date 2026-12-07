@@ -1,3 +1,4 @@
+import EditorialLinks from "@/components/EditorialLinks";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -10,7 +11,7 @@ import { PHONE_CALL_URL, PHONE_DASHED, PHONE_TEXT_URL } from "@/lib/site";
 const siteUrl = "https://www.hometownwebservicesar.com";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Arkansas Contractor Website Design",
+  title: "Affordable Contractor Website Design in Arkansas",
   description:
     "Website design for Arkansas roofers, remodelers, plumbers, electricians, landscapers, dirt work companies, and contractors that need more calls.",
   path: "/contractor-websites",
@@ -19,8 +20,8 @@ export const metadata: Metadata = createPageMetadata({
 const contractorVideos = [
   {
     title: "Mayo’s Remodeling",
-    label: "Remodeling Demo",
-    text: "A modern remodeling website demo built around services, project photos, trust points, and quote requests.",
+    label: "Live Remodeling Website",
+    text: "A modern remodeling website built around services, project photos, trust points, and quote requests.",
     src: "/videos/mayos.mp4",
   },
   {
@@ -207,11 +208,10 @@ export default function ContractorWebsitesPage() {
                 <div className="overflow-hidden rounded-[1.75rem] bg-black">
                   <video
                     src="/videos/onyxridge.mp4"
-                    autoPlay
+                    controls
                     muted
-                    loop
                     playsInline
-                    preload="metadata"
+                    preload="none"
                     poster="/og-image.png"
                     className="h-[360px] w-full object-cover md:h-[520px]"
                   />
@@ -391,11 +391,10 @@ export default function ContractorWebsitesPage() {
                 <div className="relative overflow-hidden bg-black">
                   <video
                     src={video.src}
-                    autoPlay
+                    controls
                     muted
-                    loop
                     playsInline
-                    preload="metadata"
+                    preload="none"
                     className="h-[260px] w-full object-cover"
                   />
 
@@ -528,6 +527,7 @@ export default function ContractorWebsitesPage() {
         </div>
       </section>
 
+      <EditorialLinks cases={["mayos-home-remodeling","red-dirt-property-services"]} guides={["contractor-website-cost-and-checklist"]} heading="Real contractor websites and what they cost" />
       <CTA />
       <Footer />
     </main>

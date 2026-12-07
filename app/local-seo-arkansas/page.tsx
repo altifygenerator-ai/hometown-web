@@ -1,3 +1,4 @@
+import EditorialLinks from "@/components/EditorialLinks";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
@@ -11,7 +12,7 @@ import { createPageMetadata } from "@/lib/seo";
 const siteUrl = "https://www.hometownwebservicesar.com";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Arkansas Local SEO Services",
+  title: "Local SEO for Arkansas Small Businesses",
   description:
     "Local SEO for Arkansas contractors and small businesses, including service pages, website structure, Google Business Profile help, and local visibility.",
   path: "/local-seo-arkansas",
@@ -150,11 +151,10 @@ export default function LocalSEOPage() {
                 <div className="overflow-hidden rounded-[1.5rem] bg-black">
                   <video
                     src="/videos/demoglenwood.mp4"
-                    autoPlay
+                    controls
                     muted
-                    loop
                     playsInline
-                    preload="metadata"
+                    preload="none"
                     className="h-[380px] w-full object-cover"
                   />
                 </div>
@@ -426,6 +426,7 @@ export default function LocalSEOPage() {
         </Reveal>
       </section>
 
+      <EditorialLinks cases={["red-dirt-property-services","lyn-and-lilis-tidy-house","natural-state-tourism-project"]} guides={[]} heading="How I apply local search principles in my own projects" />
       <CTA />
       <Footer />
     </main>

@@ -1,3 +1,4 @@
+import EditorialLinks from "@/components/EditorialLinks";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/sections/Header";
@@ -8,7 +9,7 @@ import { createPageMetadata } from "@/lib/seo";
 const siteUrl = "https://www.hometownwebservicesar.com";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Arkansas Vacation Rental Web Design",
+  title: "Cabin & Vacation Rental Web Design | Direct Booking",
   description:
     "Photo-focused websites for Arkansas cabins, Airbnbs, lodges, and vacation rentals with amenities, booking links, local content, and direct contact options.",
   path: "/vacation-rental-websites",
@@ -327,11 +328,10 @@ export default function VacationRentalWebsitesPage() {
               <div className="relative overflow-hidden rounded-[1.5rem]">
                 <video
                   src="/videos/before.mp4"
-                  autoPlay
+                  controls
                   muted
-                  loop
                   playsInline
-                  preload="metadata"
+                  preload="none"
                   className="h-[340px] w-full object-cover"
                 />
 
@@ -353,11 +353,10 @@ export default function VacationRentalWebsitesPage() {
               <div className="relative overflow-hidden rounded-[1.5rem]">
                 <video
                   src="/videos/after.mp4"
-                  autoPlay
+                  controls
                   muted
-                  loop
                   playsInline
-                  preload="metadata"
+                  preload="none"
                   className="h-[340px] w-full object-cover"
                 />
 
@@ -498,6 +497,7 @@ export default function VacationRentalWebsitesPage() {
         </div>
       </section>
 
+      <EditorialLinks cases={["at-living-water-cabins","find-a-place-booking"]} guides={["direct-booking-website-for-cabins"]} heading="See real booking websites before you decide" />
       <CTA />
 
       <Footer />
