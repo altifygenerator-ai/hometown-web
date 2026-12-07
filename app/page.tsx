@@ -1,3 +1,4 @@
+import EditorialLinks from "@/components/EditorialLinks";
 import type { Metadata } from "next";
 import Header from "@/components/sections/Header";
 import Hero from "@/components/sections/Hero";
@@ -17,7 +18,7 @@ import { createPageMetadata } from "@/lib/seo";
 const siteUrl = "https://www.hometownwebservicesar.com";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Small Business Web Design in Arkansas",
+  title: "Affordable Arkansas Web Design – Websites From $200",
   description:
     "Arkansas small business websites from $200, plus local SEO, custom booking systems and web apps. Based in Amity, serving Hot Springs and surrounding areas.",
   path: "/",
@@ -77,6 +78,7 @@ export default function Page() {
       <Process />
       <Testimonials />
       <FAQSection />
+      <EditorialLinks cases={["mayos-home-remodeling","find-a-place-booking","red-dirt-property-services","at-living-water-cabins"]} guides={["small-business-website-cost-arkansas"]} heading="Real projects and straightforward website pricing" />
       <CTA />
       <Footer />
     </main>

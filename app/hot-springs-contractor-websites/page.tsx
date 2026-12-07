@@ -1,3 +1,4 @@
+import EditorialLinks from "@/components/EditorialLinks";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -60,7 +61,7 @@ const websiteNeeds = [
 const demoProjects = [
   {
     title: "Mayo’s Remodeling",
-    label: "Remodeling Demo",
+    label: "Live Remodeling Website",
     text: "A modern contractor demo built around project photos, service clarity, trust points, and quote requests.",
     src: "/videos/mayos.mp4",
   },
@@ -199,11 +200,10 @@ export default function HotSpringsContractorWebsitesPage() {
                 <div className="overflow-hidden rounded-[1.75rem] bg-black">
                   <video
                     src="/videos/mayos.mp4"
-                    autoPlay
+                    controls
                     muted
-                    loop
                     playsInline
-                    preload="metadata"
+                    preload="none"
                     poster="/og-image.png"
                     className="h-[360px] w-full object-cover md:h-[520px]"
                   />
@@ -382,11 +382,10 @@ export default function HotSpringsContractorWebsitesPage() {
                 <div className="relative overflow-hidden bg-black">
                   <video
                     src={project.src}
-                    autoPlay
+                    controls
                     muted
-                    loop
                     playsInline
-                    preload="metadata"
+                    preload="none"
                     className="h-[260px] w-full object-cover"
                   />
 
@@ -539,6 +538,7 @@ export default function HotSpringsContractorWebsitesPage() {
       </section>
 
       <Footer />
-    </main>
+    <EditorialLinks cases={["mayos-home-remodeling","red-dirt-property-services"]} guides={["contractor-website-cost-and-checklist"]} heading="Contractor projects in the Hot Springs market" />
+      </main>
   );
 }

@@ -1,3 +1,4 @@
+import EditorialLinks from "@/components/EditorialLinks";
 import Header from "@/components/sections/Header";
 import Footer from "@/components/sections/Footer";
 import CTA from "@/components/sections/CTA";
@@ -130,6 +131,7 @@ export default function LocationPageTemplate({
         industries={data.industries}
       />
 
+      {data.slug === "hot-springs-ar" && <EditorialLinks cases={["mayos-home-remodeling","lyn-and-lilis-tidy-house","natural-state-tourism-project"]} guides={["small-business-website-cost-arkansas"]} heading="Website projects and pricing for Hot Springs businesses" />}
       <LocationFAQ faqs={data.faqs} />
 
       <CTA />

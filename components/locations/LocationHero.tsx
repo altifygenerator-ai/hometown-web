@@ -83,11 +83,10 @@ export default function LocationHero({
                 {video ? (
                   <video
                     src={video}
-                    autoPlay
+                    controls
                     muted
-                    loop
                     playsInline
-                    preload="metadata"
+                    preload="none"
                     className="h-[320px] w-full object-cover md:h-[400px]"
                   />
                 ) : image ? (

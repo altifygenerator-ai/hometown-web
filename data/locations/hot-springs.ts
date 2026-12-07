@@ -10,7 +10,7 @@ export const hotSpringsLocation: LocationData = {
   url: `${siteUrl}/locations/hot-springs-ar`,
 
   metadata: createPageMetadata({
-    title: "Hot Springs Web Design for Small Businesses",
+    title: "Hot Springs Web Design for Small Businesses – From $200",
     description:
       "Local Arkansas web design for Hot Springs contractors, vacation rentals, restaurants, cleaning companies, tourism businesses, and service companies. Free website preview available.",
     path: "/locations/hot-springs-ar",
@@ -19,15 +19,15 @@ export const hotSpringsLocation: LocationData = {
   hero: {
     eyebrow: "Hot Springs Web Design",
     title:
-      "Web design in Hot Springs for businesses that need more calls, trust, and local visibility.",
+      "Affordable website design for Hot Springs small businesses.",
     description:
-      "I build clean, mobile-friendly websites for Hot Springs contractors, cabins, vacation rentals, restaurants, cleaning companies, tourism businesses, local shops, and service businesses that need a stronger online presence and an easier way for customers to reach out.",
+      "I’m Jake, a web developer based in nearby Amity. I build affordable websites for Hot Springs contractors, cleaners, cabin owners, shops and other small businesses. See my real local work, get a starting price and request a free preview before committing.",
     primaryCta: "Get a free preview",
     secondaryCta: "View services",
   },
 
   trustItems: [
-    "Free preview before you pay",
+    "Websites starting at $200",
     "Built for Google and mobile",
     "Designed around calls and quote requests",
   ],

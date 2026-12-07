@@ -1,3 +1,4 @@
+import EditorialLinks from "@/components/EditorialLinks";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -157,7 +158,7 @@ export default function AppDevelopmentPage() {
                   poster="/app-development/webvidence-demo-poster.jpg"
                   controls
                   playsInline
-                  preload="metadata"
+                  preload="none"
                   className="aspect-video w-full rounded-[1.5rem] bg-black object-cover"
                 />
                 <div className="p-5">
@@ -308,7 +309,7 @@ export default function AppDevelopmentPage() {
                     poster="/app-development/softweek-demo-poster.jpg"
                     controls
                     playsInline
-                    preload="metadata"
+                    preload="none"
                     className="mt-6 aspect-video w-full rounded-[1.5rem] border border-[var(--border-soft)] bg-black object-cover"
                   />
 
@@ -372,6 +373,7 @@ export default function AppDevelopmentPage() {
             </div>
           </div>
         </section>
+      <EditorialLinks cases={["find-a-place-booking","webvidence","hometown-card-shop"]} guides={[]} heading="Case studies in web application development" />
       </main>
       <Footer />
     </>
