@@ -471,6 +471,7 @@ const toolsAndSpecialtyProjects: PortfolioProject[] = [
     summary:
       "A prospecting web app built around local search, evidence-backed outreach, workflow tracking, and app-style repeat use rather than static pages.",
     tags: ["SaaS", "Workflow", "Prospecting"],
+    live: { url: "https://webvidence.app/" },
   },
   {
     title: "Worksheet Editor",
