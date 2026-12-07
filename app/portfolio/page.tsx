@@ -29,11 +29,57 @@ type PortfolioSectionData = {
 export const metadata: Metadata = createPageMetadata({
   title: "Arkansas Web Design Portfolio",
   description:
-    "View websites and working demos built for Arkansas contractors, service businesses, tourism sites, restaurants, vacation rentals, and local companies.",
+    "Explore live client websites, Find A Place Booking, custom web apps, e-commerce platforms and local business projects by Hometown Web Services.",
   path: "/portfolio",
 });
 
 const featuredProjects: PortfolioProject[] = [
+  {
+  "title": "Mayo’s Home Remodeling",
+  "category": "Live client website · remodeling",
+  "summary": "A Hot Springs remodeling website featuring service and location pages, project photos, before-and-after examples and quote requests.",
+  "tags": [
+    "Contractor",
+    "Local SEO",
+    "Quote Requests"
+  ],
+  "live": {
+    "url": "https://www.mayosconstruction.com/"
+  },
+  "videos": [
+    "/videos/mayos.mp4"
+  ]
+},
+  {
+  "title": "Find A Place Booking",
+  "category": "Independent booking marketplace",
+  "summary": "A live lodging marketplace with guest search, property listings, availability calendars, host dashboards, reservations and Stripe payments.",
+  "tags": [
+    "Booking Platform",
+    "Host Dashboard",
+    "Payments",
+    "Calendar Sync"
+  ],
+  "live": {
+    "url": "https://www.findaplacebooking.com/"
+  }
+},
+  {
+  "title": "Lyn & Lili’s Tidy House",
+  "category": "Family business website",
+  "summary": "A local cleaning website with service-specific pages, starting prices, service areas and quote requests.",
+  "tags": [
+    "Cleaning",
+    "Local SEO",
+    "Quote Requests"
+  ],
+  "live": {
+    "url": "https://www.lynandlilistidyhouse.com/"
+  },
+  "images": [
+    "/lynnlilis.png"
+  ]
+},
 
   {
     title: "At Living Water Cabins",
@@ -47,7 +93,7 @@ const featuredProjects: PortfolioProject[] = [
   {
     title: "TrueClean Solutions",
     category: "Exterior Cleaning",
-    videos: ["/videos/truecleanlive.mp4"],
+    videos: ["/videos/TrueCleanLive.mp4"],
     summary:
       "A bold service business site built for soft washing, exterior cleaning, storefront cleaning, and quote requests across South Georgia.",
     tags: ["Service Business", "Soft Washing", "Local SEO"],
@@ -56,7 +102,7 @@ const featuredProjects: PortfolioProject[] = [
   {
     title: "Lakes Area R&R",
     category: "Local Business and Recreation",
-    videos: ["/videos/lakesrnrlive.mp4"],
+    videos: ["/videos/LakesRnRLive.mp4"],
     summary:
       "A cleaner rebuild for a Minnesota recreation business, organizing rentals, local links, shopping, food, and visitor info into one easier site.",
     tags: ["Rebuild", "Local Business", "Tourism"],
@@ -65,6 +111,22 @@ const featuredProjects: PortfolioProject[] = [
 ];
 
 const liveClientProjects: PortfolioProject[] = [
+  {
+  "title": "Mayo’s Home Remodeling",
+  "category": "Live client website · remodeling",
+  "summary": "A Hot Springs remodeling website featuring service and location pages, project photos, before-and-after examples and quote requests.",
+  "tags": [
+    "Contractor",
+    "Local SEO",
+    "Quote Requests"
+  ],
+  "live": {
+    "url": "https://www.mayosconstruction.com/"
+  },
+  "videos": [
+    "/videos/mayos.mp4"
+  ]
+},
   {
     title: "At Living Water Cabins",
     category: "Cabins and Direct Booking",
@@ -77,7 +139,7 @@ const liveClientProjects: PortfolioProject[] = [
   {
     title: "TrueClean Solutions",
     category: "Exterior Cleaning",
-    videos: ["/videos/truecleanlive.mp4"],
+    videos: ["/videos/TrueCleanLive.mp4"],
     summary:
       "A polished service website built to make pressure washing, soft washing, concrete cleaning, and storefront cleaning easier to understand and request.",
     tags: ["Cleaning", "Service Business", "Quotes"],
@@ -86,7 +148,7 @@ const liveClientProjects: PortfolioProject[] = [
   {
     title: "Lakes Area R&R",
     category: "Recreation and Local Business",
-    videos: ["/videos/lakesrnrlive.mp4"],
+    videos: ["/videos/LakesRnRLive.mp4"],
     summary:
       "A rebuild that organizes recreation rentals, local links, shopping, coffee, and visitor info into a cleaner, more useful site.",
     tags: ["Rebuild", "Recreation", "Local Guide"],
@@ -112,7 +174,7 @@ const liveClientProjects: PortfolioProject[] = [
   {
     title: "Apex",
     category: "Commercial and Service Business",
-    videos: ["/videos/apexlive.mp4"],
+    videos: ["/videos/ApexLive.mp4"],
     summary:
       "A sharper business website layout built to make services easier to understand and give the company a stronger first impression online.",
     tags: ["Commercial", "Services", "Branding"],
@@ -137,15 +199,6 @@ const liveClientProjects: PortfolioProject[] = [
     live: { url: "https://littlecoveearlylearning.com/" },
   },
   {
-    title: "Lyn and Lilis Cleaning",
-    category: "Cleaning Service",
-    videos: ["/videos/lynnlilisdemo.mp4"],
-    summary:
-      "A clean, modern site designed to build trust and make it easy for customers to reach out for cleaning services.",
-    tags: ["Cleaning", "Service", "Trust"],
-    live: { url: "https://www.lynandlilistidyhouse.com/" },
-  },
-  {
     title: "Ozark Roofing",
     category: "Roofing and Construction",
     videos: ["/videos/seo-demo-2.mp4"],
@@ -154,26 +207,9 @@ const liveClientProjects: PortfolioProject[] = [
     tags: ["Roofing", "Construction", "Contractor"],
     live: { url: "https://ozarkroofing.online/" },
   },
-  {
-    title: "Richards Property Management",
-    category: "Landscaping and Dirt Work",
-    images: ["/rpm1.png", "/rpm2.png", "/rpm3.png"],
-    summary:
-      "A site built to support their online presence and bring in more calls for landscaping and dirt work services by showing work, explaining services, and making contact easy.",
-    tags: ["Landscaping", "Dirt Work", "SEO"],
-    live: { url: "https://richardslandmanagementllc.com/" },
-  },
 ];
 
 const contractorAndServiceDemos: PortfolioProject[] = [
-   {
-    title: "Mayo’s Remodeling",
-    category: "Remodeling and Contractor",
-    videos: ["/videos/mayosforcapcut.mp4"],
-    summary:
-      "A modern remodeling website demo built to show services, project photos, trust points, and easy quote requests for homeowners.",
-    tags: ["Remodeling", "Contractor", "Quote Requests"],
-  },
   {
     title: "Onyx Ridge Building Solutions",
     category: "Construction and Remodeling",
@@ -289,6 +325,19 @@ const localBusinessAndRestaurantProjects: PortfolioProject[] = [
 
 const tourismAndGuideProjects: PortfolioProject[] = [
   {
+  "title": "Natural State Tourism Project",
+  "category": "Independent tourism guide network",
+  "summary": "Five Arkansas destination guides with business listings, events, lodging, trip-planning content and featured placement options.",
+  "tags": [
+    "Multi-site Network",
+    "Local Discovery",
+    "Content SEO"
+  ],
+  "live": {
+    "url": "https://www.naturalstatetourismproject.org/"
+  }
+},
+  {
     title: "Hot Springs Arkansas",
     category: "Tourism",
     videos: ["/videos/hotsprings.mp4"],
@@ -325,7 +374,89 @@ const tourismAndGuideProjects: PortfolioProject[] = [
   },
 ];
 
+const ownedServiceProjects: PortfolioProject[] = [{
+  "title": "Red Dirt Property Services",
+  "category": "Own business website",
+  "summary": "A local property services website with dedicated service and city pages, job photos and estimate requests.",
+  "tags": [
+    "Contractor",
+    "Local SEO",
+    "Lead Generation"
+  ],
+  "live": {
+    "url": "https://www.reddirtpropertyservicesar.com/"
+  }
+},{
+  "title": "Lyn & Lili’s Tidy House",
+  "category": "Family business website",
+  "summary": "A local cleaning website with service-specific pages, starting prices, service areas and quote requests.",
+  "tags": [
+    "Cleaning",
+    "Local SEO",
+    "Quote Requests"
+  ],
+  "live": {
+    "url": "https://www.lynandlilistidyhouse.com/"
+  },
+  "images": [
+    "/lynnlilis.png"
+  ]
+}];
+
 const toolsAndSpecialtyProjects: PortfolioProject[] = [
+  {
+  "title": "Find A Place Booking",
+  "category": "Independent booking marketplace",
+  "summary": "A live lodging marketplace with guest search, property listings, availability calendars, host dashboards, reservations and Stripe payments.",
+  "tags": [
+    "Booking Platform",
+    "Host Dashboard",
+    "Payments",
+    "Calendar Sync"
+  ],
+  "live": {
+    "url": "https://www.findaplacebooking.com/"
+  }
+},
+  {
+  "title": "Hometown Card Shop",
+  "category": "Independent e-commerce marketplace",
+  "summary": "A trading-card marketplace with product search, filters, independent seller storefronts and seller-specific shipping details.",
+  "tags": [
+    "E-commerce",
+    "Marketplace",
+    "Seller Storefronts"
+  ],
+  "live": {
+    "url": "https://www.hometowncardshop.com/"
+  }
+},
+  {
+  "title": "Arkansas Land Pros",
+  "category": "Independent contractor lead marketplace",
+  "summary": "A platform collecting property service requests and letting matching contractors preview and unlock job leads.",
+  "tags": [
+    "Lead Marketplace",
+    "Contractor Profiles",
+    "Payments"
+  ],
+  "live": {
+    "url": "https://www.arkansaslandpros.com/"
+  }
+},
+  {
+  "title": "SoftWeek Planner",
+  "category": "Independent education web app",
+  "summary": "A flexible homeschool curriculum planner with ordered lessons, progress tracking, weekly exceptions and completed-work records.",
+  "tags": [
+    "SaaS",
+    "Education",
+    "Saved Data"
+  ],
+  "live": {
+    "url": "https://www.softweekplanner.com/"
+  }
+},
   {
     title: "Clark Transportation Services",
     category: "Custom Business System",
@@ -340,11 +471,12 @@ const toolsAndSpecialtyProjects: PortfolioProject[] = [
     summary:
       "A prospecting web app built around local search, evidence-backed outreach, workflow tracking, and app-style repeat use rather than static pages.",
     tags: ["SaaS", "Workflow", "Prospecting"],
+    live: { url: "https://webvidence.app/" },
   },
   {
     title: "Worksheet Editor",
     category: "SaaS Tool",
-    images: ["/we1.png", "/we2.png", "/we3.png", "/we4.png"],
+    images: ["/we1.png", "/we2.png", "/we3.png"],
     summary:
       "A simple tool to help teachers create and organize worksheets with a clean interface focused on speed, usability, and productivity.",
     tags: ["SaaS", "Education", "Productivity"],
@@ -353,6 +485,7 @@ const toolsAndSpecialtyProjects: PortfolioProject[] = [
 ];
 
 const portfolioSections: PortfolioSectionData[] = [
+  { id: "owned-service-sites", eyebrow: "Own and family business websites", title: "Websites I use in real local businesses", text: "These are our own and family business projects. They show how I use service websites, local search and quote forms in day-to-day operations.", projects: ownedServiceProjects },
   {
     id: "live-client-sites",
     eyebrow: "Live client work",
@@ -391,7 +524,7 @@ const portfolioSections: PortfolioSectionData[] = [
 ];
 
 const allProjects: PortfolioProject[] = [
-  ...featuredProjects,
+  ...ownedServiceProjects,
   ...liveClientProjects,
   ...contractorAndServiceDemos,
   ...localBusinessAndRestaurantProjects,
@@ -485,7 +618,7 @@ export default function PortfolioPage() {
                 <p className="section-kicker mb-5">Portfolio</p>
 
                 <h1 className="text-balance max-w-4xl text-5xl leading-[0.95] tracking-[-0.05em] md:text-7xl">
-                  Websites, demos, and local business builds.
+                  Small business websites, booking platforms and web apps.
                 </h1>
 
                 <p className="mt-7 max-w-2xl text-lg leading-8 text-[var(--text-soft)]">

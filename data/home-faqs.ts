@@ -1,4 +1,6 @@
 export const homeFaqs = [
+  { question: "How much does a small business website cost?", answer: "Simple small business websites start at $200. Larger sites, custom features, hosting and ongoing maintenance are quoted based on what your business needs." },
+  { question: "Can you build online booking or custom business software?", answer: "Yes. Find A Place Booking is a live example of my reservation platform work. I also build customer portals, dashboards, online payment flows and smaller custom tools for businesses." },
   {
     question: "Do small businesses in Arkansas need a website?",
     answer:

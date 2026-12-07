@@ -30,10 +30,10 @@ export default function CustomSystemsPreview() {
 
           <div>
             <p className="text-lg leading-8 text-[var(--text-soft)]">
-              Webvidence and SoftWeek are current product examples, and Clark
-              Transportation shows the business-system side. These are real
-              builds with saved data, workflows, dashboards, forms, accounts,
-              and repeat use — not just app mockups.
+              Find A Place Booking is a live example of a full reservation platform.
+              Webvidence, SoftWeek and Clark Transportation show other ways custom
+              software can simplify everyday business work. Start with the
+              problem you need solved, not a long list of features.
             </p>
           </div>
         </motion.div>
@@ -57,12 +57,12 @@ export default function CustomSystemsPreview() {
               </div>
 
               <div className="rounded-[1.5rem] border border-[var(--border-soft)] bg-[var(--bg-alt)] p-5">
-                <p className="text-xs text-[var(--text-soft)]">Productivity app</p>
-                <h3 className="mt-3 text-2xl">SoftWeek</h3>
+                <p className="text-xs text-[var(--text-soft)]">Booking marketplace</p>
+                <h3 className="mt-3 text-2xl">Find A Place Booking</h3>
                 <p className="mt-3 text-sm leading-6 text-[var(--text-soft)]">
-                  Flexible weekly planning, saved weeks, child views, status
-                  tracking, and a calmer app-first workflow.
+                  Guest search, availability calendars, host accounts, reservations and payments.
                 </p>
+                <a href="https://www.findaplacebooking.com/" className="mt-4 inline-block text-sm underline underline-offset-4">Visit the platform →</a>
               </div>
 
               <div className="rounded-[1.5rem] border border-[var(--border-soft)] bg-[var(--bg-alt)] p-5">
